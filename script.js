@@ -44,12 +44,16 @@ const translations = {
     'news.hermes.text': 'Über die letzten Monate habe ich einen Hermes Agenten getestet. Hier mein Fazit:',
     'news.hermes.download': 'Report Hermes Agent.docx herunterladen',
     'achievements.heading': 'Aktuelle Erfolge',
+    'achievements.erwinwenzl.title': 'Erwin Wenzl Preis',
+    'achievements.erwinwenzl.text':
+      'Hauptpreis in der Kategorie Schule beim Erwin Wenzl Preis 2026, dotiert mit 700 €.',
+    'achievements.erwinwenzl.alt': 'Verleihung des Erwin Wenzl Preises',
     'achievements.matura.grade': '1,0',
     'achievements.matura.title': 'Matura mit 1,0',
     'achievements.matura.text': 'Abschluss der Matura mit ausgezeichnetem Erfolg (Note 1,0).',
     'achievements.hansriegel.title': 'Hans Riegel Fachpreis',
     'achievements.hansriegel.text':
-      'Auszeichnung für meine Abschlussarbeit mit dem Hans Riegel Fachpreis.',
+      'Auszeichnung für meine Abschlussarbeit mit dem Hans Riegel Fachpreis, dotiert mit 400 €.',
     'achievements.hansriegel.download': 'Abschlussarbeit als PDF herunterladen',
     'achievements.hansriegel.alt': 'Verleihung des Hans Riegel Fachpreises',
     'achievements.youngscience.alt': 'Agarplatte mit Hemmhöfen',
@@ -130,12 +134,17 @@ const translations = {
     'news.hermes.text': 'Over the past few months, I tested a Hermes agent. Here are my conclusions:',
     'news.hermes.download': 'Download Hermes Agent report (.docx)',
     'achievements.heading': 'Recent Achievements',
+    'achievements.erwinwenzl.title': 'Erwin Wenzl Preis',
+    'achievements.erwinwenzl.text':
+      'Main prize in the School category of the Erwin Wenzl Preis 2026, with prize money of €700.',
+    'achievements.erwinwenzl.alt': 'Erwin Wenzl Preis award ceremony',
     'achievements.matura.grade': '1.0',
     'achievements.matura.title': 'Graduated with a perfect 1.0',
     'achievements.matura.text':
       'Graduated from secondary school (Matura) with distinction, achieving the top grade of 1.0.',
     'achievements.hansriegel.title': 'Hans Riegel Fachpreis',
-    'achievements.hansriegel.text': 'Awarded the Hans Riegel Fachpreis for my final thesis.',
+    'achievements.hansriegel.text':
+      'Awarded the Hans Riegel Fachpreis for my final thesis, with prize money of €400.',
     'achievements.hansriegel.download': 'Download thesis (PDF)',
     'achievements.hansriegel.alt': 'Hans Riegel Fachpreis award ceremony',
     'achievements.youngscience.alt': 'Agar plate with inhibition zones',

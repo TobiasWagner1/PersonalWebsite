@@ -354,7 +354,7 @@ main > .film { padding: 0; height: 320vh; height: 320svh; transition: color 0.2s
 .achievements {
   margin-top: 36px;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 44px var(--gap);
 }
 
@@ -366,6 +366,8 @@ main > .film { padding: 0; height: 320vh; height: 320svh; transition: color 0.2s
   object-position: 62% 50%;
   margin-bottom: 20px;
 }
+
+.tile.group { object-position: 50% 30%; }
 
 .grade {
   background: var(--agar);
@@ -479,6 +481,7 @@ footer {
 /* ===== Responsive ===== */
 @media (max-width: 1080px) {
   .news-track { --per-view: 3; }
+  .achievements { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 860px) {
