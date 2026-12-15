@@ -4,24 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tobias Wagner</title>
+  <meta name="theme-color" content="#E7C75B">
+  <link rel="preload" href="fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
- 
+
   <!-- Navigation -->
-  <header>
+  <header id="site-header">
     <nav>
-      <div class="logo">Tobias Wagner</div>
+      <a class="logo" href="#top">Tobias Wagner</a>
       <div class="nav-right">
-        <div class="lang-switch">
-          <button type="button" class="lang-btn active" data-lang="de">DE</button>
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
-        </div>
-        <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
         <ul class="nav-links" id="nav-links">
           <li><a href="#about" data-i18n="nav.about">Über mich</a></li>
           <li><a href="#achievements" data-i18n="nav.achievements">Erfolge</a></li>
@@ -30,177 +23,196 @@
           <li><a href="#skills" data-i18n="nav.skills">Fähigkeiten</a></li>
           <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
         </ul>
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active" data-lang="de">DE</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
       </div>
     </nav>
   </header>
 
-  <!-- Hero / Einstieg -->
-  <section class="hero">
-    <div class="hero-content">
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" data-tone="agar">
       <div class="hero-text">
         <h1 data-i18n="hero.title">Hallo, ich bin Tobias</h1>
-        <p data-i18n="hero.subtitle">Herzlich Willkommen auf meiner Website!
-        </p>
-      </div>
-      <div class="hero-image">
-        <img src="profil.jpg" alt="Foto von Tobias Wagner">
+        <p data-i18n="hero.subtitle">Herzlich Willkommen auf meiner Website!</p>
         <div class="social-links">
-          <a href="https://github.com/TobiasWagner1" target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
-              <path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.21.66.79.55A10.51 10.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/>
-            </svg>
-          </a>
-          <a href="https://www.linkedin.com/in/tobias-wagner-517390427/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
-              <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/>
-            </svg>
-          </a>
+          <a class="social-link" href="https://github.com/TobiasWagner1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.21.66.79.55A10.51 10.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>GitHub</a>
+          <a class="social-link" href="https://www.linkedin.com/in/tobias-wagner-517390427/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>LinkedIn</a>
         </div>
       </div>
-    </div>
-  </section>
+      <div class="plate">
+        <canvas id="ring" aria-hidden="true"></canvas>
+        <div class="photo"><img src="assets/portrait.webp" alt="Foto von Tobias Wagner" width="1200" height="1600"></div>
+      </div>
+    </section>
 
-  <!-- Über mich -->
-  <section id="about">
-    <h2 data-i18n="about.heading">Über mich</h2>
-    <p data-i18n="about.text">Im Frühjahr 2026 habe ich meine Matura abgeschlossen und wurde dann aufgrund ein paar unglücklicher Umstände in eine Art "Gap Year" gezwungen. Im Moment nutze ich die gewonnene Zeit, um mein IT Skillset auszubauen. Ich komme von einem stark naturwissenschaftlich orientierten Hintergrund und bin fasziniert von der Schnittstelle zwischen moderner Technologie und Naturwissenschaften (Stichwort: KI bei der Proteinmodellierung). Ab nächstem Jahr werde ich in diese Richtung auch ein Studium beginnen (CSE an der ETH). Wenn sich eine passende Chance ergibt, bin ich aber bereit, das Studium dafür abzusagen, es soll kein Hindernis sein. Da ich diesen Weg zwar spannend finde, ihn durch KI aber auch in gewissem Ausmaß als bedroht sehe, bin ich auch offen für Alternativen. Im Moment experimentiere ich dementsprechend auch viel mit Startup Ideen und eigenen Projekten herum. So oder so denke ich, dass Erfahrungen im tatsächlichen Berufsalltag immer wichtiger werden, weshalb ich mich sehr über (unbezahlte) Praktika freuen würde (Kontaktformular am Ende der Seite).</p>
-  </section>
+    <!-- About: scroll-driven film from the yeast cell to the protein -->
+    <section id="about" class="film" data-tone="agar">
+      <div class="film-pin">
+        <div class="film-run" aria-hidden="true">
+          <div class="film-stage"><canvas id="film"></canvas><span class="film-title" data-i18n="about.heading">Über mich</span></div>
+        </div>
+        <div class="film-text">
+          <h2 data-i18n="about.heading">Über mich</h2>
+          <p data-i18n="about.text1">Im Frühjahr 2026 habe ich meine Matura abgeschlossen und wurde dann aufgrund ein paar unglücklicher Umstände in eine Art "Gap Year" gezwungen. Im Moment nutze ich die gewonnene Zeit, um mein IT Skillset auszubauen.</p>
+          <p data-i18n="about.text2">Ich komme von einem stark naturwissenschaftlich orientierten Hintergrund und bin fasziniert von der Schnittstelle zwischen moderner Technologie und Naturwissenschaften (Stichwort: KI bei der Proteinmodellierung). Ab nächstem Jahr werde ich in diese Richtung auch ein Studium beginnen (CSE an der ETH). Wenn sich eine passende Chance ergibt, bin ich aber bereit, das Studium dafür abzusagen, es soll kein Hindernis sein.</p>
+          <p data-i18n="about.text3">Da ich diesen Weg zwar spannend finde, ihn durch KI aber auch in gewissem Ausmaß als bedroht sehe, bin ich auch offen für Alternativen. Im Moment experimentiere ich dementsprechend auch viel mit Startup Ideen und eigenen Projekten herum. So oder so denke ich, dass Erfahrungen im tatsächlichen Berufsalltag immer wichtiger werden, weshalb ich mich sehr über (unbezahlte) Praktika freuen würde (Kontaktformular am Ende der Seite).</p>
+        </div>
+      </div>
+    </section>
 
-  <!-- Aktuelles -->
-  <section id="news">
-    <div class="news-head">
-      <h2 data-i18n="news.heading">Aktuelles</h2>
-      <div class="news-nav">
-        <button type="button" class="news-arrow" id="news-prev" aria-label="Zurück" data-i18n-aria="news.prev">
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <button type="button" class="news-arrow" id="news-next" aria-label="Weiter" data-i18n-aria="news.next">
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
+    <!-- Latest -->
+    <section id="news" data-tone="ink">
+      <div class="news-head">
+        <h2 data-i18n="news.heading">Aktuelles</h2>
+        <div class="news-nav">
+          <button type="button" class="news-arrow" id="news-prev" aria-label="Zurück" data-i18n-aria="news.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+          <button type="button" class="news-arrow" id="news-next" aria-label="Weiter" data-i18n-aria="news.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+        </div>
       </div>
-    </div>
-    <div class="news-grid" id="news-track">
-      <div class="achievement-card">
-        <h3 data-i18n="news.picoradar.title">Raspberry Pi Pico: Ultraschall-Radar</h3>
-        <p data-i18n="news.picoradar.text">Mein erstes Mikrocontroller-Projekt: ein kleines Radar, einmal in MicroPython und einmal in C. Hier mein Bericht:</p>
-        <a href="Report%20Pico%20Radar.docx" download class="achievement-download" data-i18n="news.picoradar.download">Report Pico Radar.docx herunterladen</a>
+      <div class="news-track" id="news-track" tabindex="0" role="group" aria-label="Aktuelles" data-i18n-aria="news.heading">
+        <article class="sample">
+          <canvas class="dish" data-dish="picoradar" aria-hidden="true"></canvas>
+          <h3 data-i18n="news.picoradar.title">Raspberry Pi Pico: Ultraschall-Radar</h3>
+          <p data-i18n="news.picoradar.text">Mein erstes Mikrocontroller-Projekt: ein kleines Radar, einmal in MicroPython und einmal in C. Hier mein Bericht:</p>
+          <a class="download" href="Report%20Pico%20Radar.docx" download><svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 17.5h14"/></svg><span data-i18n="news.picoradar.download">Report Pico Radar.docx herunterladen</span></a>
+        </article>
+        <article class="sample">
+          <canvas class="dish" data-dish="higgsfield" aria-hidden="true"></canvas>
+          <h3 data-i18n="news.higgsfield.title">Claude x Higgsfield</h3>
+          <p data-i18n="news.higgsfield.text">Ich habe Claude mit dem KI-Videogenerator Higgsfield verbunden und damit ein Promo-Video für Squadmode erstellt. Hier mein Bericht:</p>
+          <a class="download" href="Report%20Claude%20x%20Higgsfield.docx" download><svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 17.5h14"/></svg><span data-i18n="news.higgsfield.download">Report Claude x Higgsfield.docx herunterladen</span></a>
+        </article>
+        <article class="sample">
+          <canvas class="dish" data-dish="localai" aria-hidden="true"></canvas>
+          <h3 data-i18n="news.localai.title">Lokale KI: Experimente mit Ollama</h3>
+          <p data-i18n="news.localai.text">Zwei kleine Python-Experimente mit KI-Modellen, die direkt auf meinem Laptop laufen. Hier mein Bericht:</p>
+          <a class="download" href="Report%20Local%20AI.docx" download><svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 17.5h14"/></svg><span data-i18n="news.localai.download">Report Local AI.docx herunterladen</span></a>
+        </article>
+        <article class="sample">
+          <canvas class="dish" data-dish="cs50x" aria-hidden="true"></canvas>
+          <h3 data-i18n="news.cs50x.title">Harvard CS50x: Start mit (echter) Informatik</h3>
+          <p data-i18n="news.cs50x.text">Nach Python ein Blick unter die Haube: C, SQL &amp; Co. Hier meine ersten Eindrücke:</p>
+          <a class="download" href="Report%20CS50x.docx" download><svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 17.5h14"/></svg><span data-i18n="news.cs50x.download">Report CS50x.docx herunterladen</span></a>
+        </article>
+        <article class="sample">
+          <canvas class="dish" data-dish="cs50p" aria-hidden="true"></canvas>
+          <h3 data-i18n="news.cs50p.title">Harvard CS50P (fast) abgeschlossen</h3>
+          <p data-i18n="news.cs50p.text">Den Großteil von Harvards Python-Kurs CS50P habe ich abgeschlossen. Hier mein Fazit:</p>
+          <a class="download" href="Report%20CS50P.docx" download><svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 17.5h14"/></svg><span data-i18n="news.cs50p.download">Report CS50P.docx herunterladen</span></a>
+        </article>
+        <article class="sample">
+          <canvas class="dish" data-dish="squadmode" aria-hidden="true"></canvas>
+          <h3 data-i18n="news.squadmode.title">Mein erstes SaaS: Squadmode</h3>
+          <p data-i18n="news.squadmode.text">Ich habe eine erste SaaS-Applikation gebaut, vom Grundgerüst bis zum fertigen Pitch Deck (mit Claude).</p>
+          <a class="download" href="Report%20Squadmode.docx" download><svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 17.5h14"/></svg><span data-i18n="news.squadmode.download">Report Squadmode.docx herunterladen</span></a>
+        </article>
+        <article class="sample">
+          <canvas class="dish" data-dish="n8n" aria-hidden="true"></canvas>
+          <h3 data-i18n="news.n8n.title">n8n im Test</h3>
+          <p data-i18n="news.n8n.text">Ich habe n8n getestet</p>
+          <a class="download" href="Report%20n8n.docx" download><svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 17.5h14"/></svg><span data-i18n="news.n8n.download">Report n8n.docx herunterladen</span></a>
+        </article>
+        <article class="sample">
+          <canvas class="dish" data-dish="hermes" aria-hidden="true"></canvas>
+          <h3 data-i18n="news.hermes.title">Testphase von Hermes Agent abgeschlossen</h3>
+          <p data-i18n="news.hermes.text">Über die letzten Monate habe ich einen Hermes Agenten getestet. Hier mein Fazit:</p>
+          <a class="download" href="Report%20Hermes%20Agent.docx" download><svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 17.5h14"/></svg><span data-i18n="news.hermes.download">Report Hermes Agent.docx herunterladen</span></a>
+        </article>
       </div>
-      <div class="achievement-card">
-        <h3 data-i18n="news.higgsfield.title">Claude x Higgsfield</h3>
-        <p data-i18n="news.higgsfield.text">Ich habe Claude mit dem KI-Videogenerator Higgsfield verbunden und damit ein Promo-Video für Squadmode erstellt. Hier mein Bericht:</p>
-        <a href="Report%20Claude%20x%20Higgsfield.docx" download class="achievement-download" data-i18n="news.higgsfield.download">Report Claude x Higgsfield.docx herunterladen</a>
-      </div>
-      <div class="achievement-card">
-        <h3 data-i18n="news.localai.title">Lokale KI: Experimente mit Ollama</h3>
-        <p data-i18n="news.localai.text">Zwei kleine Python-Experimente mit KI-Modellen, die direkt auf meinem Laptop laufen. Hier mein Bericht:</p>
-        <a href="Report%20Local%20AI.docx" download class="achievement-download" data-i18n="news.localai.download">Report Local AI.docx herunterladen</a>
-      </div>
-      <div class="achievement-card">
-        <h3 data-i18n="news.cs50x.title">Harvard CS50x: Start mit (echter) Informatik</h3>
-        <p data-i18n="news.cs50x.text">Nach Python ein Blick unter die Haube: C, SQL &amp; Co. Hier meine ersten Eindrücke:</p>
-        <a href="Report%20CS50x.docx" download class="achievement-download" data-i18n="news.cs50x.download">Report CS50x.docx herunterladen</a>
-      </div>
-      <div class="achievement-card">
-        <h3 data-i18n="news.cs50p.title">Harvard CS50P (fast) abgeschlossen</h3>
-        <p data-i18n="news.cs50p.text">Den Großteil von Harvards Python-Kurs CS50P habe ich abgeschlossen. Hier mein Fazit:</p>
-        <a href="Report%20CS50P.docx" download class="achievement-download" data-i18n="news.cs50p.download">Report CS50P.docx herunterladen</a>
-      </div>
-      <div class="achievement-card">
-        <h3 data-i18n="news.squadmode.title">Mein erstes SaaS: Squadmode</h3>
-        <p data-i18n="news.squadmode.text">Ich habe eine erste SaaS-Applikation gebaut, vom Grundgerüst bis zum fertigen Pitch Deck (mit Claude).</p>
-        <a href="Report%20Squadmode.docx" download class="achievement-download" data-i18n="news.squadmode.download">Report Squadmode.docx herunterladen</a>
-      </div>
-      <div class="achievement-card">
-        <h3 data-i18n="news.n8n.title">n8n im Test</h3>
-        <p data-i18n="news.n8n.text">Ich habe n8n getestet</p>
-        <a href="Report%20n8n.docx" download class="achievement-download" data-i18n="news.n8n.download">Report n8n.docx herunterladen</a>
-      </div>
-      <div class="achievement-card">
-        <h3 data-i18n="news.hermes.title">Testphase von Hermes Agent abgeschlossen</h3>
-        <p data-i18n="news.hermes.text">Über die letzten Monate habe ich einen Hermes Agenten getestet. Hier mein Fazit:</p>
-        <a href="Report%20Hermes%20Agent.docx" download class="achievement-download" data-i18n="news.hermes.download">Report Hermes Agent.docx herunterladen</a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Aktuelle Erfolge -->
-  <section id="achievements">
-    <h2 data-i18n="achievements.heading">Aktuelle Erfolge</h2>
-    <div class="achievements-grid">
-      <div class="achievement-card">
-        <img src="matura.jpg" alt="Matura mit 1,0" class="achievement-image">
-        <h3 data-i18n="achievements.matura.title">Matura mit 1,0</h3>
-        <p data-i18n="achievements.matura.text">Abschluss der Matura mit ausgezeichnetem Erfolg (Note 1,0).</p>
+    <!-- Achievements -->
+    <section id="achievements" data-tone="white">
+      <h2 data-i18n="achievements.heading">Aktuelle Erfolge</h2>
+      <div class="achievements">
+        <article>
+          <div class="tile grade" aria-hidden="true" data-i18n="achievements.matura.grade">1,0</div>
+          <h3 data-i18n="achievements.matura.title">Matura mit 1,0</h3>
+          <p data-i18n="achievements.matura.text">Abschluss der Matura mit ausgezeichnetem Erfolg (Note 1,0).</p>
+        </article>
+        <article>
+          <img class="tile" src="assets/hans-riegel-fachpreis.webp" alt="Verleihung des Hans Riegel Fachpreises" data-i18n-alt="achievements.hansriegel.alt" width="1500" height="897" loading="lazy">
+          <h3 data-i18n="achievements.hansriegel.title">Hans Riegel Fachpreis</h3>
+          <p data-i18n="achievements.hansriegel.text">Auszeichnung für meine Abschlussarbeit mit dem Hans Riegel Fachpreis.</p>
+          <a class="download" href="abschlussarbeit.pdf" download><svg class="dl" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8.5l5 5 5-5M3 17.5h14"/></svg><span data-i18n="achievements.hansriegel.download">Abschlussarbeit als PDF herunterladen</span></a>
+        </article>
+        <article>
+          <div class="tile agar"><img src="assets/agar.webp" alt="Agarplatte mit Hemmhöfen" data-i18n-alt="achievements.youngscience.alt" width="1200" height="1200" loading="lazy"><span data-i18n="achievements.youngscience.caption">Illustration</span></div>
+          <h3 data-i18n="achievements.youngscience.title">3. Platz Young Science - Jugend innovativ</h3>
+          <p data-i18n="achievements.youngscience.text">Die steigende Antibiotikaresistenz von Bakterien ist eine der größten Herausforderungen der aktuellen Medizin. In einem Wahlpflichtfach hat unser Team mit alternativen Mitteln (zB. Pechsalbe) und naturwissenschaftlichen Methoden (zB. Agardiffusionstest) nach Lösungen gesucht.</p>
+        </article>
       </div>
-      <div class="achievement-card">
-        <img src="hans-riegel-fachpreis.jpg" alt="Hans Riegel Fachpreis" class="achievement-image">
-        <h3 data-i18n="achievements.hansriegel.title">Hans Riegel Fachpreis</h3>
-        <p data-i18n="achievements.hansriegel.text">Auszeichnung für meine Abschlussarbeit mit dem Hans Riegel Fachpreis.</p>
-        <a href="abschlussarbeit.pdf" download class="achievement-download" data-i18n="achievements.hansriegel.download">Abschlussarbeit als PDF herunterladen</a>
-      </div>
-      <div class="achievement-card">
-        <img src="Young Science.png" alt="Young Science - Jugend innovativ" class="achievement-image">
-        <h3 data-i18n="achievements.youngscience.title">3. Platz Young Science - Jugend innovativ</h3>
-        <p data-i18n="achievements.youngscience.text">Die steigende Antibiotikaresistenz von Bakterien ist eine der größten Herausforderungen der aktuellen Medizin. In einem Wahlpflichtfach hat unser Team mit alternativen Mitteln (zB. Pechsalbe) und naturwissenschaftlichen Methoden (zB. Agardiffusionstest) nach Lösungen gesucht.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Lebenslauf -->
-  <section id="cv">
-    <h2 data-i18n="cv.heading">Lebenslauf</h2>
-    <ul>
-      <li data-i18n="cv.item1">Frühjahr 2026 – heute: "Gap Year"</li>
-      <li data-i18n="cv.item2">2018 - 2026: BRG Schloss Wagrain Vöcklabruck</li>
-    </ul>
-  </section>
+    <!-- CV -->
+    <section id="cv" class="split" data-tone="white">
+      <h2 data-i18n="cv.heading">Lebenslauf</h2>
+      <dl class="rows">
+        <div><dt data-i18n="cv.item1.date">Frühjahr 2026 – heute</dt><dd data-i18n="cv.item1">"Gap Year"</dd></div>
+        <div><dt data-i18n="cv.item2.date">2018 – 2026</dt><dd data-i18n="cv.item2">BRG Schloss Wagrain Vöcklabruck</dd></div>
+      </dl>
+    </section>
 
-  <!-- Projekte -->
-  <section id="projects">
-    <h2 data-i18n="projects.heading">Projekte</h2>
-    <div class="projects-grid">
-      <div class="project-card">
+    <!-- Projects -->
+    <section id="projects" class="split" data-tone="agar">
+      <h2 data-i18n="projects.heading">Projekte</h2>
+      <div class="rows">
+      <article class="project">
         <h3 data-i18n="projects.item1.title">Coding Grundlagen</h3>
         <p data-i18n="projects.item1.text">Auch wenn ich kein reiner Softwareentwickler sein möchte, halte ich gewisse Grundlagen für essenziell. Im Moment nutze ich die Harvard online Kurse CS50P und CS50x um einen Überblick für Python bzw. generell Computer Science zu bekommen.</p>
-      </div>
-      <div class="project-card">
+      </article>
+      <article class="project">
         <h3 data-i18n="projects.item2.title">Künstliche Intelligenz in der Entwicklung</h3>
-        <p data-i18n="projects.item2.text">Um ein fundamentales Verständnis für die Funktionsweise von KI aufzubauen, besuche ich ab 1. Oktober Vorlesungen des Bachelors Artificial Intelligence an der JKU.</p>
-      </div>
-      <div class="project-card">
+        <p data-i18n="projects.item2.text">Um ein fundamentales Verständnis für die Funktionsweise von KI aufzubauen, besuche ich seit Oktober Vorlesungen des Bachelors Artificial Intelligence an der JKU.</p>
+      </article>
+      <article class="project">
         <h3 data-i18n="projects.item3.title">Künstliche Intelligenz als Anwender</h3>
-        <p data-i18n="projects.item3.text">Künstliche Intelligenz zu verstehen ist die eine Sache, sie effektiv anzuwenden die andere. Im Moment nutze ich einen Hostinger Server, um mit einem Hermes Agenten zu experimentieren. In naher Zukunft will ich mir auch Openclaw und n8n nochmal genauer ansehen.</p>
+        <p data-i18n="projects.item3.text">Künstliche Intelligenz zu verstehen ist die eine Sache, sie effektiv anzuwenden die andere. Auf einem Hostinger Server habe ich einen Hermes Agenten und n8n getestet. In naher Zukunft will ich mir auch Openclaw genauer ansehen.</p>
+      </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Fähigkeiten -->
-  <section id="skills">
-    <h2 data-i18n="skills.heading">Fähigkeiten</h2>
-    <ul class="skills-list">
-      <li data-i18n="skills.item1">Public Speaking</li>
-      <li data-i18n="skills.item2">Naturwissenschaften (fundiertes Wissen aufgrund Schwerpunkt in der Schule)</li>
-      <li data-i18n="skills.item3">Hoffentlich bald: Naturwissenschaften x KI</li>
-    </ul>
-  </section>
+    <!-- Skills -->
+    <section id="skills" class="split" data-tone="agar">
+      <h2 data-i18n="skills.heading">Fähigkeiten</h2>
+      <ul class="rows skills-list">
+        <li data-i18n="skills.item1">Public Speaking</li>
+        <li data-i18n="skills.item2">Naturwissenschaften (fundiertes Wissen aufgrund Schwerpunkt in der Schule)</li>
+        <li class="soon" data-i18n="skills.item3">Hoffentlich bald: Naturwissenschaften x KI</li>
+      </ul>
+    </section>
 
-  <!-- Kontakt -->
-  <section id="contact">
-    <h2 data-i18n="contact.heading">Kontakt</h2>
-    <form id="contact-form" action="https://formspree.io/f/myegvnko" method="POST">
-      <input type="text" name="name" data-i18n-placeholder="contact.name" placeholder="Dein Name" required>
-      <input type="email" name="email" data-i18n-placeholder="contact.email" placeholder="Deine E-Mail" required>
-      <textarea name="message" data-i18n-placeholder="contact.message" placeholder="Deine Nachricht" required></textarea>
-      <input type="text" name="_gotcha" style="display:none">
-      <button type="submit" data-i18n="contact.send">Senden</button>
-      <p id="form-status" class="form-status"></p>
-    </form>
-  </section>
+    <!-- Contact -->
+    <section id="contact" class="split" data-tone="ink">
+      <div>
+        <h2 data-i18n="contact.heading">Kontakt</h2>
+        <div class="social-links">
+          <a class="social-link" href="https://github.com/TobiasWagner1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.69.42.36.78 1.07.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.21.66.79.55A10.51 10.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>GitHub</a>
+          <a class="social-link" href="https://www.linkedin.com/in/tobias-wagner-517390427/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>LinkedIn</a>
+        </div>
+      </div>
+      <form id="contact-form" action="https://formspree.io/f/myegvnko" method="POST">
+        <label><span data-i18n="contact.name">Dein Name</span><input type="text" name="name" autocomplete="name" required></label>
+        <label><span data-i18n="contact.email">Deine E-Mail</span><input type="email" name="email" autocomplete="email" required></label>
+        <label><span data-i18n="contact.message">Deine Nachricht</span><textarea name="message" rows="4" required></textarea></label>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+        <button type="submit" data-i18n="contact.send">Senden</button>
+        <p id="form-status" class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
 
   <footer>
     <p>&copy; 2026 Tobias Wagner</p>
   </footer>
 
   <script src="script.js"></script>
+  <script src="visuals.js"></script>
 </body>
 </html>

@@ -10,8 +10,12 @@ const translations = {
     'hero.title': 'Hallo, ich bin Tobias',
     'hero.subtitle': 'Herzlich Willkommen auf meiner Website!',
     'about.heading': 'Über mich',
-    'about.text':
-      'Im Frühjahr 2026 habe ich meine Matura abgeschlossen und wurde dann aufgrund ein paar unglücklicher Umstände in eine Art "Gap Year" gezwungen. Im Moment nutze ich die gewonnene Zeit, um mein IT Skillset auszubauen. Ich komme von einem stark naturwissenschaftlich orientierten Hintergrund und bin fasziniert von der Schnittstelle zwischen moderner Technologie und Naturwissenschaften (Stichwort: KI bei der Proteinmodellierung). Ab nächstem Jahr werde ich in diese Richtung auch ein Studium beginnen (CSE an der ETH). Wenn sich eine passende Chance ergibt, bin ich aber bereit, das Studium dafür abzusagen, es soll kein Hindernis sein. Da ich diesen Weg zwar spannend finde, ihn durch KI aber auch in gewissem Ausmaß als bedroht sehe, bin ich auch offen für Alternativen. Im Moment experimentiere ich dementsprechend auch viel mit Startup Ideen und eigenen Projekten herum. So oder so denke ich, dass Erfahrungen im tatsächlichen Berufsalltag immer wichtiger werden, weshalb ich mich sehr über (unbezahlte) Praktika freuen würde (Kontaktformular am Ende der Seite).',
+    'about.text1':
+      'Im Frühjahr 2026 habe ich meine Matura abgeschlossen und wurde dann aufgrund ein paar unglücklicher Umstände in eine Art "Gap Year" gezwungen. Im Moment nutze ich die gewonnene Zeit, um mein IT Skillset auszubauen.',
+    'about.text2':
+      'Ich komme von einem stark naturwissenschaftlich orientierten Hintergrund und bin fasziniert von der Schnittstelle zwischen moderner Technologie und Naturwissenschaften (Stichwort: KI bei der Proteinmodellierung). Ab nächstem Jahr werde ich in diese Richtung auch ein Studium beginnen (CSE an der ETH). Wenn sich eine passende Chance ergibt, bin ich aber bereit, das Studium dafür abzusagen, es soll kein Hindernis sein.',
+    'about.text3':
+      'Da ich diesen Weg zwar spannend finde, ihn durch KI aber auch in gewissem Ausmaß als bedroht sehe, bin ich auch offen für Alternativen. Im Moment experimentiere ich dementsprechend auch viel mit Startup Ideen und eigenen Projekten herum. So oder so denke ich, dass Erfahrungen im tatsächlichen Berufsalltag immer wichtiger werden, weshalb ich mich sehr über (unbezahlte) Praktika freuen würde (Kontaktformular am Ende der Seite).',
     'news.heading': 'Aktuelles',
     'news.prev': 'Zurück',
     'news.next': 'Weiter',
@@ -40,28 +44,34 @@ const translations = {
     'news.hermes.text': 'Über die letzten Monate habe ich einen Hermes Agenten getestet. Hier mein Fazit:',
     'news.hermes.download': 'Report Hermes Agent.docx herunterladen',
     'achievements.heading': 'Aktuelle Erfolge',
+    'achievements.matura.grade': '1,0',
     'achievements.matura.title': 'Matura mit 1,0',
     'achievements.matura.text': 'Abschluss der Matura mit ausgezeichnetem Erfolg (Note 1,0).',
     'achievements.hansriegel.title': 'Hans Riegel Fachpreis',
     'achievements.hansriegel.text':
       'Auszeichnung für meine Abschlussarbeit mit dem Hans Riegel Fachpreis.',
     'achievements.hansriegel.download': 'Abschlussarbeit als PDF herunterladen',
-    'achievements.youngscience.title': '3. Platz Young Science - Jugend innovativ',
+    'achievements.hansriegel.alt': 'Verleihung des Hans Riegel Fachpreises',
+    'achievements.youngscience.alt': 'Agarplatte mit Hemmhöfen',
+    'achievements.youngscience.caption': 'Illustration',
+    'achievements.youngscience.title': '3. Platz Young Science - Jugend innovativ',
     'achievements.youngscience.text':
       'Die steigende Antibiotikaresistenz von Bakterien ist eine der größten Herausforderungen der aktuellen Medizin. In einem Wahlpflichtfach hat unser Team mit alternativen Mitteln (zB. Pechsalbe) und naturwissenschaftlichen Methoden (zB. Agardiffusionstest) nach Lösungen gesucht.',
     'cv.heading': 'Lebenslauf',
-    'cv.item1': 'Frühjahr 2026 – heute: "Gap Year"',
-    'cv.item2': '2018 – 2026: BRG Schloss Wagrain Vöcklabruck',
+    'cv.item1.date': 'Frühjahr 2026 – heute',
+    'cv.item1': '"Gap Year"',
+    'cv.item2.date': '2018 – 2026',
+    'cv.item2': 'BRG Schloss Wagrain Vöcklabruck',
     'projects.heading': 'Projekte',
     'projects.item1.title': 'Coding Grundlagen',
     'projects.item1.text':
       'Auch wenn ich kein reiner Softwareentwickler sein möchte, halte ich gewisse Grundlagen für essenziell. Im Moment nutze ich die Harvard online Kurse CS50P und CS50x um einen Überblick für Python bzw. generell Computer Science zu bekommen.',
     'projects.item2.title': 'Künstliche Intelligenz in der Entwicklung',
     'projects.item2.text':
-      'Um ein fundamentales Verständnis für die Funktionsweise von KI aufzubauen, besuche ich ab 1. Oktober Vorlesungen des Bachelors Artificial Intelligence an der JKU.',
+      'Um ein fundamentales Verständnis für die Funktionsweise von KI aufzubauen, besuche ich seit Oktober Vorlesungen des Bachelors Artificial Intelligence an der JKU.',
     'projects.item3.title': 'Künstliche Intelligenz als Anwender',
     'projects.item3.text':
-      'Künstliche Intelligenz zu verstehen ist die eine Sache, sie effektiv anzuwenden die andere. Im Moment nutze ich einen Hostinger Server, um mit einem Hermes Agenten zu experimentieren. In naher Zukunft will ich mir auch Openclaw und n8n nochmal genauer ansehen.',
+      'Künstliche Intelligenz zu verstehen ist die eine Sache, sie effektiv anzuwenden die andere. Auf einem Hostinger Server habe ich einen Hermes Agenten und n8n getestet. In naher Zukunft will ich mir auch Openclaw genauer ansehen.',
     'skills.heading': 'Fähigkeiten',
     'skills.item1': 'Public Speaking',
     'skills.item2': 'Naturwissenschaften (fundiertes Wissen aufgrund Schwerpunkt in der Schule)',
@@ -86,8 +96,12 @@ const translations = {
     'hero.title': "Hi, I'm Tobias",
     'hero.subtitle': 'Welcome to my website!',
     'about.heading': 'About me',
-    'about.text':
-      'In spring 2026 I finished secondary school (Matura) and, due to a few unfortunate circumstances, was then forced into a kind of "gap year". Right now I\'m using this time to build up my IT skillset. I come from a strongly science-oriented background and am fascinated by the intersection of modern technology and the natural sciences (keyword: AI in protein modeling). Starting next year I\'ll begin a degree in this direction (CSE at ETH). If a fitting opportunity comes up, though, I\'m willing to call off the degree for it, it shouldn\'t be an obstacle. While I find this path exciting, I also see it as threatened by AI to a certain extent, so I\'m open to alternatives as well. Accordingly, I\'m currently experimenting a lot with startup ideas and my own projects. Either way, I believe that experience in an actual work environment is becoming more and more important, which is why I\'d be very happy about (unpaid) internships (contact form at the bottom of the page).',
+    'about.text1':
+      'In spring 2026 I finished secondary school (Matura) and, due to a few unfortunate circumstances, was then forced into a kind of "gap year". Right now I\'m using this time to build up my IT skillset.',
+    'about.text2':
+      'I come from a strongly science-oriented background and am fascinated by the intersection of modern technology and the natural sciences (keyword: AI in protein modeling). Starting next year I\'ll begin a degree in this direction (CSE at ETH). If a fitting opportunity comes up, though, I\'m willing to call off the degree for it, it shouldn\'t be an obstacle.',
+    'about.text3':
+      'While I find this path exciting, I also see it as threatened by AI to a certain extent, so I\'m open to alternatives as well. Accordingly, I\'m currently experimenting a lot with startup ideas and my own projects. Either way, I believe that experience in an actual work environment is becoming more and more important, which is why I\'d be very happy about (unpaid) internships (contact form at the bottom of the page).',
     'news.heading': 'Latest',
     'news.prev': 'Previous',
     'news.next': 'Next',
@@ -116,28 +130,34 @@ const translations = {
     'news.hermes.text': 'Over the past few months, I tested a Hermes agent. Here are my conclusions:',
     'news.hermes.download': 'Download Hermes Agent report (.docx)',
     'achievements.heading': 'Recent Achievements',
+    'achievements.matura.grade': '1.0',
     'achievements.matura.title': 'Graduated with a perfect 1.0',
     'achievements.matura.text':
       'Graduated from secondary school (Matura) with distinction, achieving the top grade of 1.0.',
     'achievements.hansriegel.title': 'Hans Riegel Fachpreis',
     'achievements.hansriegel.text': 'Awarded the Hans Riegel Fachpreis for my final thesis.',
     'achievements.hansriegel.download': 'Download thesis (PDF)',
-    'achievements.youngscience.title': '3rd place Young Science - Jugend innovativ',
+    'achievements.hansriegel.alt': 'Hans Riegel Fachpreis award ceremony',
+    'achievements.youngscience.alt': 'Agar plate with inhibition zones',
+    'achievements.youngscience.caption': 'Illustration',
+    'achievements.youngscience.title': '3rd place Young Science - Jugend innovativ',
     'achievements.youngscience.text':
       "Rising antibiotic resistance in bacteria is one of the biggest challenges facing modern medicine. In an elective course, our team searched for solutions using alternative remedies (e.g. pitch ointment) and scientific methods (e.g. agar diffusion tests).",
     'cv.heading': 'CV',
-    'cv.item1': 'Spring 2026 – present: "Gap Year"',
-    'cv.item2': '2018 – 2026: BRG Schloss Wagrain Vöcklabruck',
+    'cv.item1.date': 'Spring 2026 – present',
+    'cv.item1': '"Gap Year"',
+    'cv.item2.date': '2018 – 2026',
+    'cv.item2': 'BRG Schloss Wagrain Vöcklabruck',
     'projects.heading': 'Projects',
     'projects.item1.title': 'Coding fundamentals',
     'projects.item1.text':
       "Even though I don't want to become a pure software developer, I consider certain fundamentals essential. Right now I'm using Harvard's online courses CS50P and CS50x to get an overview of Python and computer science in general.",
     'projects.item2.title': 'AI in development',
     'projects.item2.text':
-      "To build a fundamental understanding of how AI works, I'll be attending lectures from the Artificial Intelligence bachelor's program at JKU starting October 1st.",
+      "To build a fundamental understanding of how AI works, I've been attending lectures from the Artificial Intelligence bachelor's program at JKU since October.",
     'projects.item3.title': 'AI as a user',
     'projects.item3.text':
-      "Understanding artificial intelligence is one thing, using it effectively is another. Right now I'm using a Hostinger server to experiment with a Hermes agent. In the near future I also want to take a closer look at Openclaw and n8n.",
+      "Understanding artificial intelligence is one thing, using it effectively is another. I tested a Hermes agent and n8n on a Hostinger server. In the near future I also want to take a closer look at Openclaw.",
     'skills.heading': 'Skills',
     'skills.item1': 'Public speaking',
     'skills.item2': 'Natural sciences (solid knowledge from my school specialization)',
@@ -164,10 +184,10 @@ function applyLanguage(lang) {
     }
   });
 
-  document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
-    const key = el.getAttribute('data-i18n-placeholder');
+  document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+    const key = el.getAttribute('data-i18n-alt');
     if (dict[key] !== undefined) {
-      el.setAttribute('placeholder', dict[key]);
+      el.setAttribute('alt', dict[key]);
     }
   });
 
@@ -233,7 +253,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (newsTrack && newsPrev && newsNext) {
     const step = () => {
-      const card = newsTrack.querySelector('.achievement-card');
+      const card = newsTrack.querySelector('.sample');
       const gap = parseFloat(getComputedStyle(newsTrack).columnGap) || 0;
       return card ? card.getBoundingClientRect().width + gap : newsTrack.clientWidth;
     };
