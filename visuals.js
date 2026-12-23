@@ -179,6 +179,21 @@
   const table = Array.from({ length: 400 }, () => [noise(), noise(), noise()]);
 
   const dishes = {
+    // The LEGO crane: lower, grab the wheel, carry it across and back
+    legocrane(t, dot) {
+      const c = (t / 6.5) % 2, back = c >= 1, p = c % 1;
+      const go = smooth(0.36, 0.64, p), x = mix(0, 0.42, back ? 1 - go : go);
+      const up = smooth(0.12, 0.34, p) * smooth(0.9, 0.68, p), y = mix(0.36, 0.02, up);
+      const open = Math.max(smooth(0.1, 0.02, p), smooth(0.92, 0.99, p)) * 0.07;
+      for (let i = 0; i < 9; i++) dot(-0.68 + i * 0.075, 0.58, 0.034);
+      for (let i = 0; i < 14; i++) { dot(-0.46, 0.5 - i * 0.075, 0.026); dot(-0.34, 0.5 - i * 0.075, 0.026); }
+      for (let i = 0; i < 17; i++) dot(-0.62 + i * 0.075, -0.52, 0.03);
+      for (let yy = -0.44; yy < y - 0.24; yy += 0.05) dot(x, yy, 0.013);
+      for (let i = -2; i <= 2; i++) dot(x + i * (0.1 + open / 2), y - 0.22, 0.028);
+      for (let i = 0; i < 4; i++) for (const s of [-1, 1]) dot(x + s * (0.2 + open), y - 0.15 + i * 0.062, 0.028);
+      for (let i = 0; i < 12; i++) dot(x + Math.cos(i / 12 * TAU) * 0.125, y + Math.sin(i / 12 * TAU) * 0.125, 0.03, true);
+      dot(x, y, 0.035, true);
+    },
     // Sensor on a servo: 0 to 180 degrees, echoes light up as the sweep passes
     picoradar(t, dot) {
       const sweep = Math.PI * (0.5 - 0.5 * Math.cos(t * 0.8));
